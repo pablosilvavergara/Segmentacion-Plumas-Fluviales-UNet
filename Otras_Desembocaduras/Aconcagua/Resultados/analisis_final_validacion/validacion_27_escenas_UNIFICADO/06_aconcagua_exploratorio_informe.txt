@@ -1,0 +1,44 @@
+ANÁLISIS EXPLORATORIO — ACONCAGUA
+Muestra dirigida de 27 fechas; no representa todas las imágenes aptas.
+Huella de selección: b9389eb7b6143bb2
+Clasificación visual utilizada: 04c_aconcagua_claridad_visual_20261122_114112_829025.csv
+
+rio                                   aconcagua
+n_total                                      27
+n_positivas                                  21
+n_negativas_provisionales                     6
+TP_px                                    254682
+FP_px                                     50061
+FN_px                                    197789
+TN_px                                   4026723
+IoU_micro                              0.506798
+Dice_micro                             0.672682
+precision_micro                        0.835727
+sensibilidad_micro                     0.562869
+especificidad_micro                     0.98772
+IoU_macro_positivas                     0.30288
+Dice_macro_positivas                   0.388299
+precision_macro_positivas              0.792317
+sensibilidad_macro_positivas           0.360077
+sensibilidad_presencia                 0.714286
+especificidad_presencia                0.666667
+precision_presencia                    0.882353
+exactitud_presencia                    0.703704
+MAE_todas_km2                          10.88402
+MAE_positivas_km2                     13.483086
+sesgo_medio_positivas_km2             -10.53267
+error_relativo_medio_positivas_pct   -35.020015
+
+RESULTADOS POR CLARIDAD
+                 n_imagenes  IoU_promedio  Dice_promedio  precision_promedio  n_precision_definida  sensibilidad_promedio    MAE_km2  plumas_no_detectadas
+claridad_visual                                                                                                                                           
+ALTA                      4      0.696140       0.798479            0.981261                     4               0.709337  14.295579                     0
+MEDIA                     8      0.271083       0.385368            0.654618                     8               0.399133  17.853585                     0
+BAJA                      9      0.156362       0.208603            0.907587                     3               0.170133   9.237090                     6
+
+ADVERTENCIAS
+- Existen regiones inciertas excluidas; los dominios evaluables difieren entre fechas.
+- La selección de fechas fue dirigida, no aleatoria: las métricas de 27 escenas no representan automáticamente todas las 77 escenas aptas de aconcagua.
+- Las negativas corresponden a ausencia de pluma VISIBLE, no ausencia física de sedimentos.
+- Las diferencias espectrales y causas de error no pueden determinarse solo a partir del IoU.
+- Para comparar ríos, mantener iguales las definiciones de referencia, dominio e indicadores.

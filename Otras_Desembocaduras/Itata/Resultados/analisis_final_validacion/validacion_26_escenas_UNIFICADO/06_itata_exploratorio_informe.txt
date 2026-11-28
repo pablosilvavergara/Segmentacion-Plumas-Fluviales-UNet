@@ -1,0 +1,45 @@
+ANÁLISIS EXPLORATORIO — ITATA
+Muestra dirigida de 26 fechas; no representa todas las imágenes aptas.
+Huella de selección: d21ef1633ad60e97
+Clasificación visual utilizada: 04c_itata_claridad_visual_20261123_115545_047705.csv
+
+rio                                        itata
+n_total                                       26
+n_positivas                                   25
+n_negativas_provisionales                      1
+TP_px                                     426160
+FP_px                                      24147
+FN_px                                    1868170
+TN_px                                    2727967
+IoU_micro                                0.18381
+Dice_micro                               0.31054
+precision_micro                         0.946377
+sensibilidad_micro                      0.185745
+especificidad_micro                     0.991226
+IoU_macro_positivas                      0.19157
+Dice_macro_positivas                    0.268564
+precision_macro_positivas               0.964386
+sensibilidad_macro_positivas            0.197533
+sensibilidad_presencia                      0.68
+especificidad_presencia                      1.0
+precision_presencia                          1.0
+exactitud_presencia                     0.692308
+MAE_todas_km2                          96.969616
+MAE_positivas_km2                     100.848401
+sesgo_medio_positivas_km2            -100.848401
+error_relativo_medio_positivas_pct    -79.038126
+
+RESULTADOS POR CLARIDAD
+                 n_imagenes  IoU_promedio  Dice_promedio  precision_promedio  n_precision_definida  sensibilidad_promedio     MAE_km2  plumas_no_detectadas
+claridad_visual                                                                                                                                            
+ALTA                      6      0.297472       0.383597            0.973159                     5               0.306762  114.906548                     1
+MEDIA                    10      0.200220       0.279734            0.963948                     6               0.205466  105.059916                     4
+BAJA                      9      0.111357       0.179462            0.957514                     6               0.115898   86.796841                     3
+
+ADVERTENCIAS
+- Solo 1 negativas visuales; evaluación de ausencia poco robusta.
+- En todas las escenas positivas el área U-Net es menor que la referencia manual.
+- La selección de fechas fue dirigida, no aleatoria: las métricas de 26 escenas no representan automáticamente todas las 91 escenas aptas de itata.
+- Las negativas corresponden a ausencia de pluma VISIBLE, no ausencia física de sedimentos.
+- Las diferencias espectrales y causas de error no pueden determinarse solo a partir del IoU.
+- Para comparar ríos, mantener iguales las definiciones de referencia, dominio e indicadores.

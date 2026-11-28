@@ -1,0 +1,6 @@
+﻿rio,fecha,estado,pct_oceano,pct_boca,pct_sin_datos,detalle,decision_final,origen_decision,justificacion_decision
+aconcagua,2026-05-17,APTA_PRELIMINAR,0.05,0.0,0.0,,MANTENER,CRITERIOS_SCL,Cumple umbrales SCL
+aconcagua,2026-06-26,APTA_PRELIMINAR,0.02,0.0,0.0,,MANTENER,CRITERIOS_SCL,Cumple umbrales SCL
+aconcagua,2026-07-03,APTA_PRELIMINAR,0.0,0.0,0.0,,MANTENER,CRITERIOS_SCL,Cumple umbrales SCL
+aconcagua,2026-09-14,APTA_PRELIMINAR,0.05,0.0,0.0,,MANTENER,CRITERIOS_SCL,Cumple umbrales SCL
+aconcagua,2026-11-08,APTA_PRELIMINAR,0.32,0.67,0.0,,MANTENER,CRITERIOS_SCL,Cumple umbrales SCL

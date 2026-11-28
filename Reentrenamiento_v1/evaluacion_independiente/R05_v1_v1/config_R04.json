@@ -1,0 +1,31 @@
+{
+  "version": "v1",
+  "modelo_base": "C:\\Users\\Usuario\\Desktop\\Trabajo_memoria\\ProyectoIAX_PLUMA_MAIPO\\entrega3\\Data\\modelos\\unet_maipo_final.keras",
+  "sha256_modelo_base": "c56695db17b186aefa0fd86d9920d0d3bccbedc04296e41068795d153568a24e",
+  "dataset": "C:\\Users\\Usuario\\Desktop\\Trabajo_memoria\\ProyectoIAX_PLUMA_MAIPO\\Reentrenamiento_v1\\conjuntos_entrenamiento\\dataset_R03_v1",
+  "sha256_dataset": {
+    "config_dataset.json": "e734af4f1a65f1d5da9ba647e144337403c99ed98cf21e101626a7646ab930b2",
+    "manifiesto_79_escenas.csv": "da2a61e0c81a303b234998654c433e54f75f41bcb1e7ebf90b97bf7930e94f71",
+    "manifiesto_escenas.csv": "30a9bb796e1b09961191e50ca260923c898bf37a5141c51f9e5c42dddb3be766",
+    "manifiesto_parches.csv": "7be9c53de33d0a9a70855f820bfde55233534fd3c2c5233ad0c1a9588db01344",
+    "W_train.npy": "e2848cf12230cc9c04fd6ed4726135c7987da71758b25b5f9e086af1985893e4",
+    "W_val.npy": "f6bff24ee7f33b0ac728c5014bae83054462441ba44e99c13509648bd8f9eb00",
+    "X_train.npy": "84c1bb2a90ad2adb502371dd68195d13eeb55756bbadc3b6361354ef97550a4b",
+    "X_val.npy": "31d425dedbf33c0c3aa696728d12661a7d53adef32256172d57ecbe21f7fd8dd",
+    "Y_train.npy": "590f4a8d08668cc24c07be68c67ebb4315d5dfeac517022a13d743111c3234e9",
+    "Y_val.npy": "a9a631c5f2364ccc8f2dceef160d6314e4940b2094800ae79594127ecba95d86"
+  },
+  "semilla": 42,
+  "learning_rate": 1e-05,
+  "batch_size": 8,
+  "epocas_max": 50,
+  "paciencia": 8,
+  "umbral": 0.5,
+  "optimizador": "Adam",
+  "loss": "BCE + Dice suave con W",
+  "criterio_checkpoint": "min val_loss global entre epocas entrenadas",
+  "tensorflow": "2.21.0",
+  "keras": "3.15.1",
+  "capas": "todas entrenables",
+  "augmentacion": false
+}

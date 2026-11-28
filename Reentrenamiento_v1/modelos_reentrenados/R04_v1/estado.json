@@ -1,0 +1,7 @@
+{
+  "estado": "COMPLETO",
+  "mejor_epoca": 37,
+  "epocas_ejecutadas": 45,
+  "val_loss": 0.48965364348289486,
+  "sha256_modelo": "69cffad6114a4704c5a47c00027ffb7f43695c2dc351499e3aec3114c3e03d45"
+}

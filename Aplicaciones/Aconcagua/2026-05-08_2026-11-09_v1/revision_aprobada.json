@@ -1,0 +1,16 @@
+{
+  "sha256_control": "754e316e6978704c24ac61476bc9946c7de1aa6d6129fac05411d4407116f6d9",
+  "descargas": {
+    "catalogo.csv": "6c479dafd520a17535eefe6b1b9c825d4a661dad98f6ae42f56a5c7d393281b9",
+    "sentinel_raw\\2026-05-17.tif": "8228b2e639f9e08221be8b47999dbb43afca41addb4785675715d694176e81e2",
+    "sentinel_raw\\2026-06-26.tif": "dba0f43f39189e645c8a173536603e651cb70892afcf8dfdf46e8f853664e305",
+    "sentinel_raw\\2026-07-03.tif": "21590abfc8c2b7396610576f04c11911a7f973b7db2217bf4598676fadb00dbd",
+    "sentinel_raw\\2026-09-14.tif": "d23364d91f5d3b51bd4f55992f74958026b6e9dc79a6e610cf4b3030fe44935a",
+    "sentinel_raw\\2026-11-08.tif": "53add1322b391230a5b4f71c19976806a603ea0c7c998773d2fb9bf748256098",
+    "sentinel_raw\\SCL\\2026-05-17_SCL.tif": "4eb0cc02c843a467a21777b7f10d6eb56dc83a8e77839d599b876d3b047034f6",
+    "sentinel_raw\\SCL\\2026-06-26_SCL.tif": "701dda3c72e7f77cfffa13bfcc1d1ded0af7c67ff03b09c3a0d04a1a9cc7c236",
+    "sentinel_raw\\SCL\\2026-07-03_SCL.tif": "0f0f723ab77041b8ba5b6113cd93e55523cef52686867fe653d6ba0e029cdf17",
+    "sentinel_raw\\SCL\\2026-09-14_SCL.tif": "6df759c57838d7ed607d1508425837da7d7bb1f3c0f7b81bda48914d367d6f3e",
+    "sentinel_raw\\SCL\\2026-11-08_SCL.tif": "b17c4097f74bb5e94e76ca40d36e7e385d6b3419dae8a0cb13a3a767937da0c6"
+  }
+}

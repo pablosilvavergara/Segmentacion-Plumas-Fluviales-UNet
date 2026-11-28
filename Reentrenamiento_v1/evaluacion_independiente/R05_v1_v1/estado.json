@@ -1,0 +1,10 @@
+{
+  "estado": "COMPLETO",
+  "escenas": 79,
+  "inferencias": 158,
+  "mejor_epoca": 37,
+  "segundos": 350.1832873999956,
+  "coincidencias_historicas": 79,
+  "sha256_metricas": "c3c4a23ad5083883b6db799174f59e8d8379cb43a30a52a9a5f1f9d4fa3e7054",
+  "sha256_auditoria_linea_base": "fb870eae6efd6f70cb990b3547f800b4a681e98f9e5637d0fd9b2c6122952da6"
+}

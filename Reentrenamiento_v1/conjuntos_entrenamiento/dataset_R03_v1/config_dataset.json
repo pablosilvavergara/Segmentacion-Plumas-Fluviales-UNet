@@ -1,0 +1,19 @@
+{
+  "semilla": 42,
+  "dias_evento": 5,
+  "parche": 128,
+  "stride": 64,
+  "normalizacion": "P2-P98 por banda positiva",
+  "bandas": [
+    "B04",
+    "B03",
+    "B02"
+  ],
+  "escenas": 60,
+  "test": 79,
+  "parches": {
+    "train": 2093,
+    "val": 528
+  },
+  "pesos": "binarios; dominio oceánico menos incierto y RGB inválido"
+}

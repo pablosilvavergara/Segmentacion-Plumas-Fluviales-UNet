@@ -1,0 +1,48 @@
+﻿grupo_temporal,fecha_inicio,fecha_fin,escenas,rios
+0,2023-11-04,2023-11-04,1,constitucion
+1,2023-11-19,2023-11-19,1,itata
+2,2023-11-29,2023-12-14,6,"aconcagua, constitucion, itata"
+3,2023-12-29,2023-12-29,1,aconcagua
+4,2024-01-18,2024-01-18,2,"constitucion, itata"
+5,2024-02-02,2024-02-02,1,itata
+6,2024-02-12,2024-02-17,2,"aconcagua, constitucion"
+7,2024-03-08,2024-03-13,2,"constitucion, itata"
+8,2024-04-17,2024-04-17,1,constitucion
+9,2024-05-12,2024-05-17,4,"aconcagua, constitucion, itata"
+10,2024-07-01,2024-07-11,4,"aconcagua, constitucion, itata"
+11,2024-08-10,2024-08-15,2,"aconcagua, itata"
+12,2024-09-14,2024-09-14,1,aconcagua
+13,2024-09-24,2024-09-24,1,aconcagua
+14,2024-10-14,2024-10-14,1,itata
+15,2024-10-24,2024-10-24,1,aconcagua
+16,2024-11-13,2024-11-13,2,"constitucion, itata"
+17,2024-11-28,2024-11-28,2,"aconcagua, constitucion"
+18,2024-12-23,2024-12-23,1,constitucion
+19,2025-01-17,2025-01-27,3,"aconcagua, itata"
+20,2025-02-06,2025-02-11,3,"constitucion, itata"
+21,2025-02-26,2025-02-26,1,constitucion
+22,2025-03-08,2025-03-08,1,constitucion
+23,2025-03-18,2025-03-23,2,"constitucion, itata"
+24,2025-04-12,2025-04-12,2,"constitucion, itata"
+25,2025-05-27,2025-06-01,2,"aconcagua, itata"
+26,2025-06-18,2025-06-18,1,itata
+27,2025-06-26,2025-07-01,2,constitucion
+28,2025-07-11,2025-07-11,2,"aconcagua, itata"
+29,2025-07-28,2025-07-28,1,aconcagua
+30,2025-08-10,2025-08-10,1,aconcagua
+31,2025-08-25,2025-08-25,1,constitucion
+32,2025-09-09,2025-09-09,1,constitucion
+33,2025-09-29,2025-09-29,1,itata
+34,2025-10-06,2025-10-06,1,aconcagua
+35,2025-10-19,2025-10-19,1,itata
+36,2025-11-18,2025-11-18,2,"constitucion, itata"
+37,2025-12-03,2025-12-03,1,itata
+38,2025-12-25,2025-12-25,1,aconcagua
+39,2026-01-17,2026-01-22,2,"aconcagua, itata"
+40,2026-02-06,2026-02-11,2,"aconcagua, itata"
+41,2026-02-21,2026-02-21,1,aconcagua
+42,2026-03-03,2026-03-03,2,"constitucion, itata"
+43,2026-03-28,2026-03-28,1,constitucion
+44,2026-04-07,2026-04-07,2,"constitucion, itata"
+45,2026-04-22,2026-04-27,2,aconcagua
+46,2026-05-07,2026-05-07,1,aconcagua

@@ -1,0 +1,6 @@
+﻿rio,fecha,modelo,pluma_predicha_px,area_predicha_km2,presencia_predicha
+aconcagua,2026-05-17,reentrenado,5165,7.360631552029609,True
+aconcagua,2026-06-26,reentrenado,19342,27.560982953899323,True
+aconcagua,2026-07-03,reentrenado,18443,26.27949104220155,True
+aconcagua,2026-09-14,reentrenado,38,0.054143768213808535,True
+aconcagua,2026-11-08,reentrenado,73200,104.29725299672448,True

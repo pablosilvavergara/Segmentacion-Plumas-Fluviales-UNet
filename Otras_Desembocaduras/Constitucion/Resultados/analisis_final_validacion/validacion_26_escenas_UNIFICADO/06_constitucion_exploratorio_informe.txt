@@ -1,0 +1,44 @@
+ANÁLISIS EXPLORATORIO — CONSTITUCION
+Muestra dirigida de 26 fechas; no representa todas las imágenes aptas.
+Huella de selección: 761d32a7046361c0
+Clasificación visual utilizada: 04c_constitucion_claridad_visual_20261124_072755_122339.csv
+
+rio                                   constitucion
+n_total                                         26
+n_positivas                                     23
+n_negativas_provisionales                        3
+TP_px                                       572231
+FP_px                                       109351
+FN_px                                       906572
+TN_px                                      2727898
+IoU_micro                                 0.360312
+Dice_micro                                0.529749
+precision_micro                           0.839563
+sensibilidad_micro                        0.386956
+especificidad_micro                       0.961459
+IoU_macro_positivas                       0.343309
+Dice_macro_positivas                      0.470663
+precision_macro_positivas                 0.837273
+sensibilidad_macro_positivas              0.376713
+sensibilidad_presencia                    0.869565
+especificidad_presencia                        0.0
+precision_presencia                       0.869565
+exactitud_presencia                       0.769231
+MAE_todas_km2                            60.869881
+MAE_positivas_km2                        67.175402
+sesgo_medio_positivas_km2               -63.006664
+error_relativo_medio_positivas_pct      -47.902693
+
+RESULTADOS POR CLARIDAD
+                 n_imagenes  IoU_promedio  Dice_promedio  precision_promedio  n_precision_definida  sensibilidad_promedio    MAE_km2  plumas_no_detectadas
+claridad_visual                                                                                                                                           
+ALTA                      6      0.381501       0.508286            0.990753                     5               0.383827  96.479142                     1
+MEDIA                    10      0.354927       0.489378            0.916170                     9               0.366514  61.833792                     1
+BAJA                      7      0.293975       0.411679            0.591027                     6               0.385185  49.688782                     1
+
+ADVERTENCIAS
+- Solo 3 negativas visuales; evaluación de ausencia poco robusta.
+- La selección de fechas fue dirigida, no aleatoria: las métricas de 26 escenas no representan automáticamente todas las 87 escenas aptas de constitucion.
+- Las negativas corresponden a ausencia de pluma VISIBLE, no ausencia física de sedimentos.
+- Las diferencias espectrales y causas de error no pueden determinarse solo a partir del IoU.
+- Para comparar ríos, mantener iguales las definiciones de referencia, dominio e indicadores.

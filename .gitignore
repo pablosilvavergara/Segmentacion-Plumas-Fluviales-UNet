@@ -1,0 +1,29 @@
+# Entorno virtual de Python
+.venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Respaldos automáticos de notebooks
+.ipynb_checkpoints/
+
+# Credenciales y variables privadas
+.env
+.env.*
+!.env.example
+# Archivos de datos pesados
+entrega3/Data/dataset_maipo.zip
+Reentrenamiento_v1/conjuntos_entrenamiento/dataset_R03_v1/X_train.npy
+# Entregas anteriores
+/entrega2/
+/entrega3/
+
+# Imágenes originales descargables
+**/sentinel_raw/
+
+# Arreglos de entrenamiento regenerables
+/Reentrenamiento_v1/conjuntos_entrenamiento/**/*.npy
+
+# Configuración local
+.vscode/
